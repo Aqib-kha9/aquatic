@@ -9,73 +9,73 @@ export interface TimelineEvent {
 
 export const timeline: TimelineEvent[] = [
   {
-    year: "2023",
+    year: "Mar 2023",
     title: "Company Incorporation",
     description:
-      "AQUATIC Nature Private Limited was officially incorporated on March 28, 2023, under the Companies Act, 2013 with CIN U32909MP2023PTC065024, based in Madhya Pradesh, India.",
+      "AQUATIC Nature Private Limited was officially incorporated on March 28, 2023, under the Companies Act, 2013 with CIN U32909MP2023PTC065024, based in Bhopal, Madhya Pradesh, India.",
     icon: "flag",
   },
   {
-    year: "2023",
+    year: "Sep 2023",
     title: "AQUACONS Launch",
     description:
-      "Launched our consultancy vertical, AQUACONS, providing specialized advisory services in agriculture, fisheries, and rural development.",
+      "Launched our consultancy vertical, AQUACONS, providing specialized advisory services in agriculture, fisheries, food processing, and rural development.",
     icon: "consultancy",
   },
   {
-    year: "2023",
-    title: "Mahima ALF Enterprises",
+    year: "Jan 2024",
+    title: "AQUATIC AquaCare",
     description:
-      "Established our aquarium products and services division, beginning our journey of delivering premium aquariums to clients across India.",
+      "Established AQUATIC AquaCare, our aquarium products and services division, beginning the journey of delivering premium aquariums to clients across India.",
     icon: "aquarium",
   },
   {
-    year: "2024",
-    title: "Ornamental Fish Breeding Success",
+    year: "Sep 2024",
+    title: "Aquatic Nature Bio Input",
     description:
-      "Successfully bred 120+ ornamental fish species, supporting the aquarium industry and reducing dependency on wild capture.",
-    icon: "fish",
-  },
-  {
-    year: "2024",
-    title: "950+ Aquariums Delivered",
-    description:
-      "Achieved the milestone of delivering 950+ aquariums, serving 700+ satisfied clients across the country.",
-    icon: "trophy",
-  },
-  {
-    year: "2024",
-    title: "Bio Input Division",
-    description:
-      "Launched Aquatic Nature Bio Input, manufacturing eco-friendly biological inputs for sustainable aquaculture and agriculture.",
+      "Launched the Bio Input division, manufacturing eco-friendly biological inputs, probiotics, and natural supplements for sustainable aquaculture and agriculture.",
     icon: "bio",
   },
   {
-    year: "2025",
-    title: "AQUATIC AgriX & Finance",
+    year: "2024",
+    title: "Brand Identity Established",
     description:
-      "Expanded our ecosystem with AQUATIC AgriX for modern agriculture solutions and Aquatic Finance Development for rural financial inclusion.",
+      "Consolidated our brand identity and expanded operations, reaching 950+ aquariums delivered and building a strong multi-vertical foundation.",
     icon: "growth",
   },
   {
+    year: "Apr 2025",
+    title: "AQUATIC AgriX",
+    description:
+      "Expanded the ecosystem with AQUATIC AgriX, delivering modern agricultural inputs, smart farming techniques, and sustainable agri-tech solutions to farmers.",
+    icon: "leaf",
+  },
+  {
+    year: "Sep 2025",
+    title: "Mahima ALF Enterprises",
+    description:
+      "Launched Mahima ALF Enterprises, a women-led food processing unit producing nutritious, value-added food products under the RUNK brand.",
+    icon: "food",
+  },
+  {
+    year: "Dec 2025",
+    title: "Aquatic Finance Development",
+    description:
+      "Completed the six-vertical ecosystem with Aquatic Finance Development, facilitating access to finance, credit, and development funding for rural communities.",
+    icon: "finance",
+  },
+  {
     year: "2025",
-    title: "AQUATIC AquaCare",
+    title: "Training & Impact Milestones",
     description:
-      "Introduced dedicated fish health and aquaculture care services, completing our six-vertical ecosystem.",
-    icon: "health",
+      "Trained 430+ students through internship programs, supported 1,000+ farmers, partnered with 20+ NGOs and 25+ FPOs, and empowered 20+ SHGs.",
+    icon: "trophy",
   },
   {
     year: "2026",
-    title: "AQUA CONNect Volume 10",
+    title: "Ongoing Projects & Growth",
     description:
-      "Publishing the 10th volume of our flagship research publication, connecting researchers and practitioners in aquatic sciences.",
+      "Driving impact through Women Training Center Airajpur, Jal Jeevan Mission Bhabhra, Atul Gramin Prakriti Maihar, and 10+ DPR development assignments.",
     icon: "research",
-  },
-  {
-    year: "2026",
-    title: "Climate Resilient Initiative",
-    description:
-      "Launched comprehensive capacity building programs on climate resilient fisheries & agriculture with focus on gender equality and social inclusion.",
-    icon: "climate",
   },
 ];

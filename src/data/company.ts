@@ -5,18 +5,20 @@ export const company = {
   shortName: "AQUATIC Nature",
   tagline: "Sustaining Nature, Empowering Tomorrow",
   cin: "U32909MP2023PTC065024",
-  registrationDate: "March 28, 2023",
+  registrationDate: "2023",
   registrationAct: "Companies Act, 2013 (18 of 2013)",
   location: "Madhya Pradesh, India",
   established: "2023",
   email: "support@aquaticnature.in",
-  phone: "+91 98260 00000",
-  whatsapp: "919826000000",
+  phone: "0755-4481984",
+  whatsapp: "917554481984",
   address: {
-    line1: "Stater no 3 Om Nagar Colony",
-    line2: "Near MPEB Badamalehra 471311",
-    line3: "Jila Chhatarpur (Madhya Pradesh)",
+    line1: "Tyagi Bhawan 4-A Ashoka Garden",
+    line2: "Near Axis Bank, Raisen Road",
+    line3: "Bhopal, Madhya Pradesh 462023",
   },
+  mapLink: "https://maps.app.goo.gl/zAwKh7yAbi4tcuKDA",
+  reviewLink: "https://maps.app.goo.gl/zAwKh7yAbi4tcuKDA",
   social: {
     facebook: "#",
     instagram: "#",
@@ -25,12 +27,13 @@ export const company = {
     twitter: "#",
   },
   about:
-    "Aquatic Nature Private Limited is a company registered under Companies Act, 2013 (18 of 2013) with the Corporate Identification Number (CIN) U32909MP2023PTC065024 on March 28, 2023, based in Madhya Pradesh, India. We are passionate about bringing life to aquatic dreams — whether it's a small home aquarium or a large-scale fishery, we combine innovation and sustainability to create thriving aquatic environments.",
+    "AQUATIC Nature Private Limited is an integrated rural and agri development platform working across agriculture, fisheries, skill development, livelihood & entrepreneurship, and nutrition & food processing. Registered under the Companies Act, 2013 with CIN U32909MP2023PTC065024, we have consistently delivered impactful solutions through our six-vertical ecosystem — empowering farmers, women, youth, and rural communities across India.",
   vision:
-    "Striving to become a premier institution renowned for delivering high-quality training, insightful research, and expert consultancy services in agriculture and rural development to support its client organizations.",
+    "Our goal is to establish ourselves as a reliable partner in the implementation and dissemination of knowledge pertaining to sustainable agriculture, aquaculture, and rural development. We aim to achieve this by providing comprehensive solutions, empowering local communities, and assisting government initiatives through professional impact assessments, monitoring, and evidence-based planning.",
   mission:
-    "Facilitating the development of strong and dynamic Rural Financial Institutions (RFIs) through comprehensive training, expert consultancy, in-depth research, and proactive policy advocacy, addressing key issues in agriculture and rural development.",
+    "To provide comprehensive solutions in agriculture, aquaculture, and rural development while empowering farmers, women, and youth, and assisting government initiatives through professional impact assessment, monitoring, and sustainable implementation.",
   conceptHighlight: "One Mission – Multiple Verticals",
+  coreStrength: "Integrated Rural & Agri Development Platform",
 };
 
 export const navLinks = [
@@ -44,55 +47,75 @@ export const navLinks = [
 ];
 
 export const impactHighlights = [
-  { label: "Aquariums Delivered", value: "950+", icon: "fish" },
-  { label: "Fisheries Supported", value: "150+", icon: "wave" },
-  { label: "Trainees Certified", value: "300+", icon: "certificate" },
-  { label: "Partner Organizations", value: "5+", icon: "handshake" },
+  { label: "NGOs Supported", value: "20+", icon: "handshake" },
+  { label: "FPOs Engaged", value: "25+", icon: "growth" },
+  { label: "SHGs Strengthened", value: "20+", icon: "users" },
+  { label: "Students Trained", value: "430+", icon: "student" },
+  { label: "Farmers Reached", value: "1,000+", icon: "leaf" },
+  { label: "Aquarium Projects", value: "950+", icon: "aquarium" },
+  { label: "Food Products", value: "7+", icon: "product" },
+  { label: "DPR Assignments", value: "10+", icon: "research" },
 ];
 
 export const services = [
   {
-    id: "animal-husbandry",
-    title: "End-to-End Service in Animal Husbandry/Fisheries",
-    description:
-      "Providing comprehensive support for eco-friendly fishery and livestock practices, from production to market.",
+    id: "agri-fisheries",
+    title: "Agriculture & Fisheries",
+    description: "Comprehensive solutions for sustainable agriculture and fisheries development, from production to market linkage.",
     icon: "fish",
   },
   {
-    id: "aquarium-management",
-    title: "Fish Aquarium and Management",
-    description:
-      "Offering aquarium design, setup, maintenance, and equipment manufacturing for ornamental and commercial use.",
-    icon: "aquarium",
-  },
-  {
-    id: "aquacons",
-    title: "AQUACONS (Aquatic Nature Consultancy Services)",
-    description:
-      "Specialized consultancy for sustainable aquatic ecosystem management and fisheries development.",
+    id: "consultancy",
+    title: "Consultancy & Documentation",
+    description: "Professional consultancy including DPR, concept notes, SOPs, reporting, and impact assessment for government and NGO projects.",
     icon: "consultancy",
   },
   {
-    id: "agri-input",
-    title: "Agriculture Input Supply",
-    description:
-      "Supplying quality seeds, fertilizers, and tools essential for modern and sustainable farming practices.",
-    icon: "leaf",
-  },
-  {
-    id: "vocational-training",
-    title: "Vocational Trainings",
-    description:
-      "Skill development programs in fisheries, aquaculture, and agriculture to empower rural and coastal communities.",
+    id: "training",
+    title: "Training & Internship",
+    description: "Structured student internship programs, farmer training, and skill development workshops with field exposure.",
     icon: "training",
   },
   {
-    id: "monitoring",
-    title: "Monitoring and Evaluation",
-    description:
-      "Regular assessment and analysis to ensure effective implementation and impact of fisheries and agricultural projects.",
-    icon: "chart",
+    id: "women-shg",
+    title: "Women & SHG Development",
+    description: "Empowering women through Self-Help Groups, enterprise support, financial literacy, and livelihood development.",
+    icon: "users",
   },
+  {
+    id: "bio-inputs",
+    title: "Bio Inputs",
+    description: "Sustainable farming solutions including bio-fertilizers, organic inputs, and soil & crop nutrition products.",
+    icon: "bio",
+  },
+  {
+    id: "aquarium",
+    title: "Aquarium Solutions",
+    description: "Complete aquarium services — designing, manufacturing, maintenance, fish medicine & health care for commercial and home use.",
+    icon: "aquarium",
+  },
+  {
+    id: "food-product",
+    title: "Food Product (RUNK)",
+    description: "Nutritious, value-added food products through women-led manufacturing with local-to-market linkage and quality standards.",
+    icon: "product",
+  },
+];
+
+export const coreStrengthAreas = [
+  { label: "Agriculture", icon: "leaf" },
+  { label: "Fisheries", icon: "fish" },
+  { label: "Skill Development", icon: "training" },
+  { label: "Livelihood & Entrepreneurship", icon: "growth" },
+  { label: "Nutrition & Food Processing", icon: "product" },
+];
+
+export const fruitsImpact = [
+  { label: "Empowered Farmers", icon: "leaf" },
+  { label: "Skilled Youth & Students", icon: "student" },
+  { label: "Women-Led Enterprises", icon: "users" },
+  { label: "Sustainable Agriculture", icon: "bio" },
+  { label: "Rural Income Generation", icon: "finance" },
 ];
 
 export const importantLinks = [
@@ -117,8 +140,8 @@ export const importantLinks = [
 export const footerLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Our Products", href: "/products" },
-  { label: "Trainings", href: "/trainings" },
+  { label: "Our Products", href: "/ecosystem/mahima-alf" },
+  { label: "Trainings", href: "/careers" },
   { label: "Contact us", href: "/contact" },
   { label: "Gallery", href: "/gallery" },
   { label: "Careers", href: "/careers" },
