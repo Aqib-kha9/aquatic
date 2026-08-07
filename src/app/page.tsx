@@ -1,25 +1,23 @@
 import HeroSection from "@/components/home/HeroSection";
-import GlanceSection from "@/components/home/GlanceSection";
+import ImpactHighlightsSection from "@/components/home/ImpactHighlightsSection";
 import VisionMissionSection from "@/components/home/VisionMissionSection";
 import ServicesSection from "@/components/home/ServicesSection";
-import EcosystemPreviewSection from "@/components/home/EcosystemPreviewSection";
-import ImpactHighlightsSection from "@/components/home/ImpactHighlightsSection";
+import CoverageMapSection from "@/components/home/CoverageMapSection";
+import FishTrainingSection from "@/components/home/FishTrainingSection";
 import ProjectsPreviewSection from "@/components/home/ProjectsPreviewSection";
-import NewsSection from "@/components/home/NewsSection";
 import CTASection from "@/components/CTASection";
 
 export default function Home() {
   return (
-    <>
+    <main className="bg-white min-h-screen text-slate-900">
       <HeroSection />
-      <GlanceSection />
+      <ImpactHighlightsSection />
       <VisionMissionSection />
       <ServicesSection />
-      <EcosystemPreviewSection />
-      <ImpactHighlightsSection />
+      <CoverageMapSection />
+      <FishTrainingSection />
       <ProjectsPreviewSection />
-      <NewsSection />
       <CTASection />
-    </>
+    </main>
   );
 }

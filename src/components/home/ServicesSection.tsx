@@ -1,68 +1,148 @@
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 import { Icon } from "@/components/Icon";
-import { services } from "@/data/company";
-import { serviceImages } from "@/data/images";
+import { images } from "@/data/images";
 
 export default function ServicesSection() {
-    return (
-        <section className="py-20 bg-gradient-to-b from-sky-50/50 to-white">
-            <div className="max-w-7xl mx-auto px-6">
-                <div className="text-center mb-14">
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-50 text-cyan-700 text-xs font-semibold uppercase tracking-wider mb-4">
-                        <Icon name="leaf" size={12} />
-                        What We Offer
-                    </div>
-                    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-800 mb-4">
-                        Promoting Sustainable <span className="gradient-text">Fisheries & Aquaculture</span>
-                    </h2>
-                    <p className="text-base md:text-lg text-slate-500 max-w-2xl mx-auto">
-                        Comprehensive solutions spanning consultancy, products, training, and development across the aquatic ecosystem.
-                    </p>
-                </div>
+  return (
+    <section className="py-10 sm:py-16 bg-white overflow-hidden">
+      {/* Strict px-2 horizontal padding matching user directive */}
+      <div className="max-w-7xl mx-auto px-2">
+        
+        {/* TOP HEADER BAR matching reference screenshot */}
+        <div className="grid lg:grid-cols-12 gap-6 items-start mb-10">
+          
+          {/* Top Left: Main Heading */}
+          <div className="lg:col-span-6">
+            <h2 className="font-sans font-black text-4xl sm:text-5xl lg:text-6xl text-slate-900 tracking-tight">
+              Our services
+            </h2>
+          </div>
 
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {services.map((service, i) => (
-                        <div
-                            key={service.id}
-                            className="group relative bg-white rounded-2xl border border-slate-100 shadow-sm card-hover overflow-hidden"
-                        >
-                            {/* Service image */}
-                            <div className="relative h-44 overflow-hidden">
-                                <Image
-                                    src={serviceImages[service.id] || serviceImages.consultancy}
-                                    alt={service.title}
-                                    fill
-                                    sizes="(max-width: 768px) 100vw, 33vw"
-                                    className="object-cover group-hover:scale-110 transition-transform duration-500"
-                                />
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
-                                <div className="absolute top-4 left-4 w-12 h-12 rounded-xl bg-white/90 backdrop-blur-md flex items-center justify-center shadow-lg">
-                                    <Icon name={service.icon} size={24} className="text-sky-600" />
-                                </div>
-                                <span className="absolute top-4 right-4 text-3xl font-bold text-white/80">
-                                    {String(i + 1).padStart(2, "0")}
-                                </span>
-                                <h3 className="absolute bottom-3 left-4 right-4 text-lg font-bold text-white leading-snug">{service.title}</h3>
-                            </div>
-
-                            <div className="p-6">
-                                <p className="text-sm text-slate-500 leading-relaxed">{service.description}</p>
-                            </div>
-                        </div>
-                    ))}
-                </div>
-
-                <div className="text-center mt-12">
-                    <Link
-                        href="/ecosystem"
-                        className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-sky-600 to-cyan-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all"
-                    >
-                        View All Services
-                        <Icon name="arrowRight" size={18} />
-                    </Link>
-                </div>
+          {/* Top Right: Description Text & Black Pill CTA Button */}
+          <div className="lg:col-span-6 space-y-4">
+            <p className="text-slate-800 text-sm sm:text-base font-bold leading-snug">
+              We provide a full range of integrated agricultural, fisheries, bio-input, and capacity building services to empower farmers and rural enterprises.
+            </p>
+            <p className="text-slate-600 text-xs sm:text-sm font-normal leading-relaxed">
+              From specialized training and ground-level surveys to bio-input supply and consultancy — our team ensures smooth, transparent, and high-impact execution at every step.
+            </p>
+            <div>
+              <Link
+                href="/services"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-slate-950 hover:bg-slate-800 text-white text-xs font-bold transition-all duration-300 shadow-sm"
+              >
+                View all
+              </Link>
             </div>
-        </section>
-    );
+          </div>
+
+        </div>
+
+        {/* BOTTOM CARDS ROW: 1 Large Visual Photo Card + 2 Clean White Cards */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          
+          {/* CARD 1 (LEFT LARGE VISUAL PHOTO CARD - 6 cols) */}
+          <div className="lg:col-span-6 relative rounded-[32px] overflow-hidden min-h-[320px] sm:min-h-[360px] p-6 sm:p-8 bg-slate-950 text-white flex flex-col justify-between border border-slate-300 group">
+            {/* Background Photo */}
+            <Image
+              src={images.aboutField}
+              alt="Aquaculture & Fisheries"
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover opacity-75 group-hover:scale-105 transition-transform duration-700"
+            />
+            {/* Dark Overlay Scrim */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/15 pointer-events-none" />
+
+            {/* Top Row: Title & Offers Pill Badge */}
+            <div className="relative z-10 flex items-start justify-between gap-4">
+              <div className="space-y-1 max-w-md">
+                <h3 className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                  Aquaculture & Fisheries
+                </h3>
+                <p className="text-xs sm:text-sm text-white/90 font-medium leading-relaxed pt-1">
+                  High-yield fish farming training, seed supply, cage culture, and SRLM state livelihood mission training across 10 MP districts.
+                </p>
+              </div>
+
+              <span className="px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-white/30 text-[11px] font-bold text-white shrink-0">
+                500+ Trainees
+              </span>
+            </div>
+
+            {/* Bottom Row: Circular Black Arrow Action Button */}
+            <div className="relative z-10 flex justify-end pt-8">
+              <Link
+                href="/services"
+                className="w-12 h-12 rounded-full bg-slate-950 border border-white/30 flex items-center justify-center text-white hover:bg-sky-600 transition-colors duration-300"
+              >
+                <Icon name="arrowRight" size={20} className="-rotate-45" />
+              </Link>
+            </div>
+          </div>
+
+          {/* CARD 2 (MIDDLE CLEAN WHITE CARD - 3 cols) */}
+          <div className="lg:col-span-3 rounded-[28px] p-6 sm:p-7 bg-slate-50 border border-slate-200 flex flex-col justify-between min-h-[300px] group hover:border-slate-400 transition-colors">
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="px-3 py-1 rounded-full bg-white border border-slate-200 text-[11px] font-bold text-slate-700">
+                  49 Districts
+                </span>
+              </div>
+              
+              <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-snug">
+                Sustainable Agriculture
+              </h3>
+
+              <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                Bio-inputs, organic farming techniques, crop protection, and Kisan seminar workshops across Madhya Pradesh.
+              </p>
+            </div>
+
+            {/* Bottom Row: Circular Black Arrow Action Button */}
+            <div className="flex justify-end pt-6">
+              <Link
+                href="/services"
+                className="w-11 h-11 rounded-full bg-slate-950 flex items-center justify-center text-white hover:bg-sky-600 transition-colors duration-300"
+              >
+                <Icon name="arrowRight" size={18} className="-rotate-45" />
+              </Link>
+            </div>
+          </div>
+
+          {/* CARD 3 (RIGHT CLEAN WHITE CARD - 3 cols) */}
+          <div className="lg:col-span-3 rounded-[28px] p-6 sm:p-7 bg-slate-50 border border-slate-200 flex flex-col justify-between min-h-[300px] group hover:border-slate-400 transition-colors">
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="px-3 py-1 rounded-full bg-white border border-slate-200 text-[11px] font-bold text-slate-700">
+                  State-Wide M&E
+                </span>
+              </div>
+
+              <h3 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight leading-snug">
+                M&E & Consultancy
+              </h3>
+
+              <p className="text-xs text-slate-600 font-medium leading-relaxed">
+                Ground-level surveys, monitoring & evaluation, capacity building, and policy advocacy for RFIs, FPOs, and SHGs.
+              </p>
+            </div>
+
+            {/* Bottom Row: Circular Black Arrow Action Button */}
+            <div className="flex justify-end pt-6">
+              <Link
+                href="/services"
+                className="w-11 h-11 rounded-full bg-slate-950 flex items-center justify-center text-white hover:bg-sky-600 transition-colors duration-300"
+              >
+                <Icon name="arrowRight" size={18} className="-rotate-45" />
+              </Link>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
 }

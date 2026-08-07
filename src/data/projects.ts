@@ -1,125 +1,162 @@
-// Projects & Programs data
+// Projects & Programs Data
+// Source: Official 28-Page Company Profile
 
 export interface Project {
   id: string;
   title: string;
-  category: string;
-  status: "Ongoing" | "Completed" | "Upcoming";
-  startDate: string;
-  description: string;
-  objectives: string[];
+  category: "Agriculture" | "Fisheries" | "Monitoring & Evaluation" | "Skill Development" | "Consultancy" | "Community Outreach";
+  status: "Completed" | "Ongoing" | "Proposal";
   location: string;
   beneficiaries: string;
+  outcomes: string;
+  description: string;
+  highlights: string[];
   image: string;
 }
 
 export const projects: Project[] = [
   {
-    id: "p1",
-    title: "Women Training Center, Airajpur",
-    category: "Women & SHG Development",
-    status: "Ongoing",
-    startDate: "2025",
+    id: "proj-1",
+    title: "Kisan Seminar – Farmers' Awareness Program",
+    category: "Agriculture",
+    status: "Completed",
+    location: "MP Villages (Statewide)",
+    beneficiaries: "500+ Farmers",
+    outcomes: "Improved crop management, soil health awareness, organic inputs application & direct market linkages.",
     description:
-      "A dedicated women training center in Airajpur focused on skill development, entrepreneurship, and livelihood generation for rural women through aquaculture, food processing, and allied activities.",
-    objectives: [
-      "Train rural women in income-generating skills",
-      "Promote women entrepreneurship and SHG formation",
-      "Build capacity in food processing and aquaculture",
-      "Create sustainable livelihood opportunities",
+      "Conducted interactive Kisan Seminars educating farmers on crop diversification, soil health cards, organic input application, and direct market connections for sustainable and profitable agriculture.",
+    highlights: [
+      "500+ farmers trained in sustainable farming",
+      "Interactive sessions on crop diversification",
+      "Field demonstrations of bio-inputs & organic techniques",
+      "Enhanced direct market connections for rural growers",
     ],
-    location: "Airajpur, Madhya Pradesh",
-    beneficiaries: "20+ SHGs & rural women",
-    image: "women",
+    image: "leaf",
   },
   {
-    id: "p2",
-    title: "Jal Jeevan Mission – Bhabhra",
-    category: "Infrastructure Development",
-    status: "Ongoing",
-    startDate: "2025",
+    id: "proj-2",
+    title: "SRLM Online Fisheries Training Program",
+    category: "Fisheries",
+    status: "Completed",
+    location: "Statewide Madhya Pradesh",
+    beneficiaries: "200+ Fisheries Trainees & Officials",
+    outcomes: "Enhanced technical capacity in hatchery management, pond preparation, disease prevention & climate resilience.",
     description:
-      "Supporting the implementation of the Jal Jeevan Mission in Bhabhra through consultancy, monitoring, and capacity building to ensure safe and adequate drinking water to rural households.",
-    objectives: [
-      "Ensure tap water connection to rural households",
-      "Provide consultancy and monitoring support",
-      "Build local capacity for water management",
-      "Promote sustainable water source development",
+      "Specialized online training under State Rural Livelihoods Mission (SRLM) for fisheries officials and farmers covering seed production, water parameter management, and climate-resilient fish culture.",
+    highlights: [
+      "Hatchery management & quality seed production",
+      "Pond preparation & water quality testing",
+      "Fish healthcare, nutrition & disease prevention",
+      "Income augmentation for rural fisheries households",
     ],
-    location: "Bhabhra, Madhya Pradesh",
-    beneficiaries: "Rural households",
-    image: "water",
+    image: "fish",
   },
   {
-    id: "p3",
-    title: "Atul Gramin Prakriti – Maihar",
-    category: "Rural Development",
+    id: "proj-3",
+    title: "MGNREGA Rural Development & Field Oversight",
+    category: "Monitoring & Evaluation",
     status: "Ongoing",
-    startDate: "2025",
+    location: "Chhatarpur, Satna, Panna, Alirajpur, Dewas, Jabalpur, Katni, Khandwa",
+    beneficiaries: "Rural Laborers & Field Officials across 8 Districts",
+    outcomes: "Enhanced execution quality, transparent monitoring, field coordination, and structured project planning.",
     description:
-      "A rural nature and environment initiative in Maihar focused on ecological restoration, community engagement, and sustainable natural resource management for rural communities.",
-    objectives: [
-      "Promote ecological restoration in rural areas",
-      "Engage communities in conservation",
-      "Develop sustainable natural resource models",
-      "Strengthen rural-environment linkages",
+      "Partnered with MGNREGA administration for field coordination, project planning, capacity building, and monitoring of rural development works across 8 districts in Madhya Pradesh.",
+    highlights: [
+      "Field-level coordination & project oversight",
+      "Capacity building for local rural workers",
+      "Monitoring and evaluation report compilation",
+      "Quality assurance in rural asset creation",
     ],
-    location: "Maihar, Madhya Pradesh",
-    beneficiaries: "Rural communities",
-    image: "rural",
+    image: "check",
   },
   {
-    id: "p4",
-    title: "Internship Certification Program",
-    category: "Training & Internship",
-    status: "Ongoing",
-    startDate: "2024",
+    id: "proj-4",
+    title: "Impact Assessment Study – Climate Change & Crop Management",
+    category: "Consultancy",
+    status: "Completed",
+    location: "Abdullahganj, Raisen / Bhopal (M.P.)",
+    beneficiaries: "200+ Farmers",
+    outcomes: "Published comprehensive Impact Assessment Report on climate-smart agriculture and soil moisture conservation.",
     description:
-      "A structured internship and certification program that has trained 430+ students in fisheries, aquaculture, agriculture, consultancy, and rural development through hands-on field experience.",
-    objectives: [
-      "Provide practical field exposure to students",
-      "Certify 430+ students across disciplines",
-      "Bridge academia and industry",
-      "Build a skilled future workforce",
+      "In collaboration with HANS Society, Bhopal, AQUATIC Nature conducted field studies and capacity-building workshops assessing climate change impact on local crops and publishing strategic guides for adaptation.",
+    highlights: [
+      "200+ farmers trained in climate-smart agriculture",
+      "Soil health improvement & water conservation",
+      "Adaptive crop planning & resilient seed selection",
+      "Formal Impact Assessment Report published",
     ],
-    location: "Pan India",
-    beneficiaries: "430+ Students",
-    image: "training",
+    image: "sun",
   },
   {
-    id: "p5",
-    title: "DPR Development Assignments",
-    category: "Consultancy & Documentation",
-    status: "Ongoing",
-    startDate: "2024",
+    id: "proj-5",
+    title: "Ministry of Health Sanitation Field Monitoring Visits",
+    category: "Monitoring & Evaluation",
+    status: "Completed",
+    location: "Badamalehra, Chhatarpur (M.P.)",
+    beneficiaries: "Rural Population of Badamalehra Block",
+    outcomes: "Evaluated government sanitation infrastructure, hygiene practices, and provided action plan for sustainability.",
     description:
-      "Delivering Detailed Project Reports (DPRs) for 10+ assignments across agriculture, fisheries, food processing, and rural infrastructure, supporting funding and implementation decisions.",
-    objectives: [
-      "Prepare 10+ Detailed Project Reports",
-      "Support funding and scheme approvals",
-      "Provide technical and financial feasibility",
-      "Enable informed implementation decisions",
+      "Carried out field monitoring visits for Ministry of Health (Sanitation) initiatives to assess sanitation infrastructure, community awareness programs, and local healthcare scheme implementation.",
+    highlights: [
+      "Field evaluation of rural sanitation assets",
+      "Beneficiary and local health official surveys",
+      "Assessed community hygiene adoption levels",
+      "Feedback report submitted for scheme enhancement",
     ],
-    location: "Multiple States, India",
-    beneficiaries: "Government & private clients",
-    image: "research",
+    image: "shield",
   },
   {
-    id: "p6",
-    title: "Fisheries & Women Livelihood Impact Assessment",
-    category: "Socio-Economic Research",
-    status: "Ongoing",
-    startDate: "2025",
+    id: "proj-6",
+    title: "Fish Farmers' Meet & 10-District Training Program",
+    category: "Fisheries",
+    status: "Completed",
+    location: "Narmadapuram, Katni, Pipariya, Chhatarpur, Rewa, Dindori, Umariya, Badamalehra, Matkuli, Gadimalehra",
+    beneficiaries: "500 Fish Farmers (150 in Pipariya Meet)",
+    outcomes: "Boosted fish yield productivity, improved pond maintenance, seed selection, and water testing skills.",
     description:
-      "A socio-economic impact assessment study evaluating fisheries development and women livelihood programs, measuring outcomes and informing policy for inclusive growth.",
-    objectives: [
-      "Assess fisheries development impact",
-      "Evaluate women livelihood program outcomes",
-      "Generate evidence-based insights",
-      "Inform inclusive policy and programming",
+      "Organized intensive training workshops and fish farmers' meets across 10 MP districts to promote contemporary aquaculture, balanced feeding, disease control, and profitability.",
+    highlights: [
+      "500 fish culturists trained across 10 districts",
+      "Hands-on demonstration of water testing kits",
+      "Expert advice on high-yield fish seed selection",
+      "Enhanced local livelihood security and income",
     ],
-    location: "Madhya Pradesh, India",
-    beneficiaries: "1,000+ Farmers & women",
-    image: "bio",
+    image: "fish",
+  },
+  {
+    id: "proj-7",
+    title: "Cyber Security Awareness & Career Guidance Workshops",
+    category: "Skill Development",
+    status: "Completed",
+    location: "Bhopal, Chhatarpur, Chitrakoot, Satna, Indore",
+    beneficiaries: "Hundreds of Students & Rural Youth",
+    outcomes: "Awareness of cyber security risks, digital safety, data privacy, and IT career guidance.",
+    description:
+      "Conducted interactive workshops for students and young jobseekers raising awareness on cyber safety, data protection, and emerging career opportunities in IT and digital technologies.",
+    highlights: [
+      "Online threat awareness & digital privacy tips",
+      "Practical demonstrations of safe internet usage",
+      "Career counseling in IT & cyber security",
+      "Interactive Q&A and skill enhancement",
+    ],
+    image: "globe",
+  },
+  {
+    id: "proj-8",
+    title: "Satna NGO Community Outreach & Rural Development",
+    category: "Community Outreach",
+    status: "Ongoing",
+    location: "Satna District, MP (30+ Villages)",
+    beneficiaries: "30+ Rural Villages",
+    outcomes: "Strengthened community outreach, MNREGA coordination, tribal welfare, and medical checkup camps.",
+    description:
+      "Collaborated with KARTIKEY Samaj Sewa Samadhan Samiti in Satna to execute grassroots community outreach, women empowerment drives, and rural asset creation.",
+    highlights: [
+      "30+ villages covered under outreach programs",
+      "Tree plantation with Forest Department",
+      "Medical & eye checkup camps organized",
+      "MNREGA documentation & compliance support",
+    ],
+    image: "home",
   },
 ];

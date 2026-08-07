@@ -1,87 +1,62 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import PageHero from "@/components/PageHero";
-import SectionHeading from "@/components/SectionHeading";
 import CTASection from "@/components/CTASection";
 import ProjectsList from "@/components/ProjectsList";
-import { Icon } from "@/components/Icon";
 import { projects } from "@/data/projects";
-import { images } from "@/data/images";
 
 export const metadata: Metadata = {
-    title: "Projects & Programs",
-    description: "Explore AQUATIC Nature's ongoing and completed projects in fisheries, aquaculture, agriculture, and rural development.",
+  title: "Projects & Key Achievements | AQUATIC Nature Private Limited",
+  description: "Explore AQUATIC Nature's completed and ongoing projects in agriculture, fisheries, SRLM training, MGNREGA oversight, climate change impact, and sanitation monitoring.",
 };
 
 export default function ProjectsPage() {
-    const ongoing = projects.filter((p) => p.status === "Ongoing").length;
-    const completed = projects.filter((p) => p.status === "Completed").length;
-    const upcoming = projects.filter((p) => p.status === "Upcoming").length;
+  return (
+    <main className="bg-white text-slate-900 min-h-screen">
+      <PageHero
+        title="Key Achievements & Major Programs"
+        subtitle="Empirical ground-level results, field evaluations, capacity building, and collaborative interventions across 49 districts."
+        breadcrumb="Projects & Impact"
+      />
 
-    return (
-        <>
-            <PageHero
-                title="Projects & Programs"
-                subtitle="Driving sustainable development through impactful initiatives in fisheries, aquaculture, agriculture, and rural empowerment."
-                breadcrumb="Projects & Programs"
-            />
+      {/* Intro Stats */}
+      <section className="py-12 bg-white border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div className="bg-white p-4 rounded-xl border border-slate-200">
+              <div className="text-2xl md:text-3xl font-extrabold text-sky-800">1,900+</div>
+              <div className="text-xs text-slate-600 font-semibold mt-1">Direct Beneficiaries</div>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-slate-200">
+              <div className="text-2xl md:text-3xl font-extrabold text-emerald-800">500</div>
+              <div className="text-xs text-slate-600 font-semibold mt-1">Fish Culturists Trained</div>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-slate-200">
+              <div className="text-2xl md:text-3xl font-extrabold text-amber-800">500+</div>
+              <div className="text-xs text-slate-600 font-semibold mt-1">Kisan Seminar Farmers</div>
+            </div>
+            <div className="bg-white p-4 rounded-xl border border-slate-200">
+              <div className="text-2xl md:text-3xl font-extrabold text-purple-800">8</div>
+              <div className="text-xs text-slate-600 font-semibold mt-1">MGNREGA MP Districts</div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-            {/* Stats */}
-            <section className="py-12 bg-white border-b border-slate-100 relative overflow-hidden">
-                <Image
-                    src={images.impactFarming}
-                    alt="Sustainable farming impact"
-                    fill
-                    sizes="100vw"
-                    className="object-cover opacity-5"
-                />
-                <div className="relative max-w-7xl mx-auto px-6">
-                    <div className="grid grid-cols-3 gap-4 max-w-3xl mx-auto">
-                        <div className="text-center">
-                            <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center shadow-lg mb-3">
-                                <Icon name="growth" size={28} className="text-white" />
-                            </div>
-                            <div className="text-3xl font-bold gradient-text">{ongoing}</div>
-                            <div className="text-xs text-slate-500 mt-1">Ongoing Projects</div>
-                        </div>
-                        <div className="text-center">
-                            <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center shadow-lg mb-3">
-                                <Icon name="check" size={28} className="text-white" />
-                            </div>
-                            <div className="text-3xl font-bold gradient-text">{completed}</div>
-                            <div className="text-xs text-slate-500 mt-1">Completed</div>
-                        </div>
-                        <div className="text-center">
-                            <div className="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center shadow-lg mb-3">
-                                <Icon name="calendar" size={28} className="text-white" />
-                            </div>
-                            <div className="text-3xl font-bold gradient-text">{upcoming}</div>
-                            <div className="text-xs text-slate-500 mt-1">Upcoming</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+      {/* Projects List */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ProjectsList />
+        </div>
+      </section>
 
-            {/* Projects listing */}
-            <section className="py-20 bg-gradient-to-b from-sky-50/30 to-white">
-                <div className="max-w-7xl mx-auto px-6">
-                    <SectionHeading
-                        eyebrow="Our Initiatives"
-                        title="All Projects & Programs"
-                        subtitle="Filter by category to explore our detailed initiatives and their impact across communities."
-                    />
-                    <ProjectsList />
-                </div>
-            </section>
-
-            <CTASection
-                title="Want to Collaborate on a Project?"
-                subtitle="We're always open to partnerships, funding, and collaboration for sustainable development initiatives."
-                primaryLabel="Partner With Us"
-                primaryHref="/contact"
-                secondaryLabel="Join Our Team"
-                secondaryHref="/careers"
-            />
-        </>
-    );
+      <CTASection
+        title="Need Technical Advisory or Impact Assessment?"
+        subtitle="Partner with AQUATIC Nature Pvt. Ltd. for detailed project reports, baseline surveys, and ground-level monitoring."
+        primaryLabel="Inquire Today"
+        primaryHref="/contact"
+        secondaryLabel="View Ecosystem"
+        secondaryHref="/ecosystem"
+      />
+    </main>
+  );
 }

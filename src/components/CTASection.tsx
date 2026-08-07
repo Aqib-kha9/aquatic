@@ -1,83 +1,76 @@
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { images } from "@/data/images";
 
 interface CTASectionProps {
-    title?: string;
-    subtitle?: string;
-    primaryLabel?: string;
-    primaryHref?: string;
-    secondaryLabel?: string;
-    secondaryHref?: string;
+  title?: string;
+  subtitle?: string;
+  primaryLabel?: string;
+  primaryHref?: string;
+  secondaryLabel?: string;
+  secondaryHref?: string;
 }
 
 export default function CTASection({
-    title = "Ready to Dive Into the World of Aquatic Excellence?",
-    subtitle = "Join hands with AQUATIC Nature Pvt. Ltd. for sustainable fisheries, aquaculture, and agricultural solutions. Let's build a thriving future together.",
-    primaryLabel = "Get in Touch",
-    primaryHref = "/contact",
-    secondaryLabel = "Explore Ecosystem",
-    secondaryHref = "/ecosystem",
+  title = "Ready to Dive Into Sustainable Agriculture & Aquaculture?",
+  subtitle = "Join hands with AQUATIC Nature Pvt. Ltd. for high-quality consultancy, M&E, training programs, and agricultural solutions.",
+  primaryLabel = "Get in Touch",
+  primaryHref = "/contact",
+  secondaryLabel = "Explore Services",
+  secondaryHref = "/services",
 }: CTASectionProps) {
-    return (
-        <section className="py-20 relative overflow-hidden">
-            <div className="max-w-7xl mx-auto px-6">
-                <div className="relative rounded-3xl bg-gradient-to-br from-sky-600 via-cyan-600 to-emerald-600 p-10 md:p-16 overflow-hidden shadow-2xl">
-                    {/* Background image */}
-                    <div className="absolute inset-0">
-                        <Image
-                            src={images.ctaBackground}
-                            alt="Aquaculture"
-                            fill
-                            sizes="100vw"
-                            className="object-cover opacity-20"
-                        />
-                    </div>
+  return (
+    <section className="py-8 sm:py-12 bg-white overflow-hidden">
+      {/* Strict px-2 horizontal padding matching user directive */}
+      <div className="max-w-7xl mx-auto px-2">
+        
+        {/* COMPACT CENTER-ALIGNED FULL-BLEED BACKGROUND PHOTO CTA CARD */}
+        <div className="relative rounded-[32px] overflow-hidden min-h-[240px] sm:min-h-[280px] p-6 sm:p-10 bg-slate-950 text-white flex flex-col items-center justify-center text-center border border-slate-300 group shadow-sm">
+          
+          {/* Full Background High-Res Photo */}
+          <Image
+            src={images.aboutField}
+            alt="AQUATIC Nature Full Background Field Photo"
+            fill
+            sizes="(max-width: 1280px) 100vw, 1280px"
+            className="object-cover opacity-80 group-hover:scale-105 transition-transform duration-700"
+          />
+          
+          {/* Soft Scrim Gradient Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/50 to-black/30 pointer-events-none" />
 
-                    {/* Decorative elements */}
-                    <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/10 -translate-y-1/2 translate-x-1/3" />
-                    <div className="absolute bottom-0 left-0 w-72 h-72 rounded-full bg-white/10 translate-y-1/2 -translate-x-1/3" />
+          {/* Center Main Text */}
+          <div className="relative z-10 space-y-2 max-w-3xl mb-6">
+            <h2 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight uppercase leading-tight drop-shadow-md">
+              {title}
+            </h2>
+            <p className="text-xs sm:text-sm text-white/95 font-medium leading-relaxed drop-shadow-sm max-w-xl mx-auto">
+              {subtitle}
+            </p>
+          </div>
 
-                    {/* Wave pattern */}
-                    <div className="absolute inset-0 opacity-10">
-                        <svg viewBox="0 0 1440 320" className="w-full h-full" preserveAspectRatio="none">
-                            <path
-                                fill="white"
-                                d="M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,186.7C672,203,768,181,864,160C960,139,1056,117,1152,128C1248,139,1344,181,1392,202.7L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-                            ></path>
-                        </svg>
-                    </div>
+          {/* Center Action Buttons Row */}
+          <div className="relative z-10 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href={primaryHref}
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-white hover:bg-slate-100 text-slate-950 font-black text-xs transition-all duration-300 shadow-md"
+            >
+              <span>{primaryLabel}</span>
+              <Icon name="arrowRight" size={14} />
+            </Link>
 
-                    <div className="relative text-center text-white">
-                        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold uppercase tracking-wider mb-6">
-                            <Icon name="wave" size={14} />
-                            Call to Action
-                        </div>
-                        <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-5 leading-tight max-w-3xl mx-auto">
-                            {title}
-                        </h2>
-                        <p className="text-base md:text-lg text-cyan-50 max-w-2xl mx-auto mb-8 leading-relaxed">
-                            {subtitle}
-                        </p>
-                        <div className="flex flex-wrap items-center justify-center gap-4">
-                            <Link
-                                href={primaryHref}
-                                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white text-sky-700 font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all"
-                            >
-                                {primaryLabel}
-                                <Icon name="arrowRight" size={18} />
-                            </Link>
-                            <Link
-                                href={secondaryHref}
-                                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white/10 backdrop-blur-md border border-white/30 text-white font-semibold hover:bg-white/20 transition-all"
-                            >
-                                {secondaryLabel}
-                            </Link>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    );
+            <Link
+              href={secondaryHref}
+              className="inline-flex items-center gap-2 px-7 py-3 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/30 text-white font-bold text-xs transition-all duration-300"
+            >
+              <span>{secondaryLabel}</span>
+            </Link>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
 }
